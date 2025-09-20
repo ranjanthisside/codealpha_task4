@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player by Prabhakar</title>
+    <link rel="icon" type="image/x-icon" href="music-solid-full.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/d5ae0d151d.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Pinyon+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&family=Raleway:ital,wght@0,100..900;1,100..900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+     <nav class="navbar">
+        <div class="navbar-left">
+            <!-- <img src="logo white.ico" alt="Logo" class="navbar-logo"> -->
+            <span class="navbar-title">Prabhakar Ranjan</span>
+        </div>
+        <div class="navbar-right">
+            <button class="details-btn" id="openSidebar">View Project Details</button>
+        </div>
+    </nav>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <button class="close-btn" id="closeSidebar">&times;</button>
+            <h2>Project Details</h2>
+            <ul>
+                <li><strong>Project Name:</strong> Music Player With Playlist Controls</li>
+                <li><strong>Assigned Date:</strong> 21 August 2025</li>
+                <li><strong>Completion Date:</strong> 20 Sept. 2025</li>
+                <li><strong>Done By:</strong> Prabhakar Ranjan</li>
+                <li><strong>Purpose:</strong> For Code Alpha Internship</li>
+                <li><strong>Category:</strong> Music Player | Web Application</li>
+                <li><strong>Description:</strong> This project is a simple, responsive Music Player built with HTML, CSS, and JavaScript. It plays music present from it's playlist, which is present in the source code folder. It has basic audio controls like play/pause, next/prev, Playtime Display, volume control, etc. Also, it has some special playlist features like <b>shuffle</b> and <b>Loop</b>. This project was a part of assignment on my Internship at Code Alpha.</li>
+            </ul>
+        </div>
+    </aside>
+    <h1> Music Player</h1>  
+
+<!-- music player code  -->
+    <div class="music-player-card">
+        <div class="thumbnail-container">
+            <img class="thumbnail" src="thumbnails/default-thumbnail.png" alt="">
+
+        </div>
+        <div class="song-info">
+            <h2 class="song-title">Song Title</h2>
+            <div class="volumebar">
+                <span id="volume" > <i class="fa-solid fa-volume-high"></i> </span>
+                <input type="range" id="volume-bar" class="progress-bar" min="0" max="100" value="100">
+            </div>
+            <div class="time-bar">
+                <span id="currTime" class="current-time">0:00</span>
+                <input type="range" id="progress-bar" class="progress-bar" min="0" max="100" value="0">
+                <span  id="duration" class="total-time"> 2:56</span>
+            </div>
+        </div>
+
+        <audio id="song" src=""></audio>
+
+        <div class="controls">
+            <button class="shuffle-btn" title="Shuffle"><i class="fa-solid fa-shuffle"></i></button>
+            <button id="prev" class="prev-btn" title="Previous"><i class="fa-solid fa-backward" ></i></button>
+            <button onclick="playPause()" class="player-controls" title="Play"><i class="fa-solid fa-play" id="ctrlIcon"></i></button>
+            <!-- <button class="pause-btn" title="Pause" style="display:none;"><i class="fa-solid fa-pause"></i></button> -->
+            <button id="next" class="next-btn" title="Next"><i class="fa-solid fa-forward"  ></i></button>
+            <button class="loop-btn" title="Loop"><i class="fa-solid fa-arrows-rotate"></i></button>
+        </div>
+        <div class="playlist-wrap">
+            <h3 class="playlist-title">Playlist</h3>
+            <ul class="songList" ></ul>
+        </div>
+
+    </div>
+
+</div>        
+
+    <script src="script.js"></script>
+</body>
+</html>
